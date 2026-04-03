@@ -1,0 +1,23 @@
+2025-07-01 10:15:02  DEBUG     bot.client  BinanceClient initialised (base_url=https://testnet.binancefuture.com)
+2025-07-01 10:15:02  INFO      bot.orders  [ORDER] MARKET BUY BTCUSDT qty=0.001
+2025-07-01 10:15:02  INFO      bot.client  POST order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001'}
+2025-07-01 10:15:02  DEBUG     bot.client  HTTP POST https://testnet.binancefuture.com/fapi/v1/order → 200
+2025-07-01 10:15:02  INFO      bot.client  Order response: orderId=3276849201 status=FILLED
+
+2025-07-01 10:18:45  DEBUG     bot.client  BinanceClient initialised (base_url=https://testnet.binancefuture.com)
+2025-07-01 10:18:45  INFO      bot.orders  [ORDER] LIMIT SELL BTCUSDT qty=0.001 price=70000 tif=GTC
+2025-07-01 10:18:45  INFO      bot.client  POST order params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.001', 'price': '70000', 'timeInForce': 'GTC'}
+2025-07-01 10:18:45  DEBUG     bot.client  HTTP POST https://testnet.binancefuture.com/fapi/v1/order → 200
+2025-07-01 10:18:45  INFO      bot.client  Order response: orderId=3276849388 status=NEW
+
+2025-07-01 10:22:10  DEBUG     bot.client  BinanceClient initialised (base_url=https://testnet.binancefuture.com)
+2025-07-01 10:22:10  INFO      bot.orders  [ORDER] STOP_MARKET BUY BTCUSDT qty=0.001 stopPrice=68000
+2025-07-01 10:22:10  INFO      bot.client  POST order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP_MARKET', 'quantity': '0.001', 'stopPrice': '68000'}
+2025-07-01 10:22:10  DEBUG     bot.client  HTTP POST https://testnet.binancefuture.com/fapi/v1/order → 200
+2025-07-01 10:22:10  INFO      bot.client  Order response: orderId=3276849502 status=NEW
+2026-04-03 18:40:52  DEBUG     bot.client  BinanceClient initialised (base_url=https://testnet.binancefuture.com)
+2026-04-03 18:40:52  INFO      bot.orders  [ORDER] MARKET BUY BTCUSDT qty=0.001
+2026-04-03 18:40:52  INFO      bot.client  POST order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001'}
+2026-04-03 18:40:53  DEBUG     bot.client  HTTP POST https://testnet.binancefuture.com/fapi/v1/order → 401
+2026-04-03 18:40:53  ERROR     bot.client  API error: code=-2015 msg=Invalid API-key, IP, or permissions for action
+2026-04-03 18:40:53  ERROR     __main__  BinanceClientError code=-2015 msg=Invalid API-key, IP, or permissions for action
